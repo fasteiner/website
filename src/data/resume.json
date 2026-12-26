@@ -1,0 +1,1250 @@
+{
+  "meta": {
+    "name": { "pre": "Ing. Fabian Franz", "highlight": "Steiner", "post": "BSc." },
+    "shortName": "Fabian Steiner",
+    "profileImage": "img/fabian_steiner.webp",
+    "tagline": {
+      "en": "Automation Consultant · MCP & AI integration · M365 / Azure · Vienna",
+      "de": "Automation Consultant · MCP & KI-Integration · M365 / Azure · Wien"
+    },
+    "lead": {
+      "en": "Automation with PowerShell and Python for Microsoft 365 and Azure – and, as a current focus, MCP servers that connect your systems to AI assistants. Independent consultant based in Vienna, working remotely or on-site.",
+      "de": "Automatisierung mit PowerShell und Python für Microsoft 365 und Azure – und als aktueller Schwerpunkt MCP-Server, die Ihre Systeme an KI-Assistenten anbinden. Selbstständig mit Sitz in Wien, remote oder vor Ort."
+    },
+    "cta": {
+      "icon": "fas fa-comments",
+      "label": { "en": "Start a project", "de": "Projekt anfragen" }
+    }
+  },
+
+  "pages": {
+    "home": {
+      "title": {
+        "en": "Ing. Fabian Franz Steiner BSc. – Automation Consultant & MCP Development, Vienna",
+        "de": "Ing. Fabian Franz Steiner BSc. – Automation Consultant & MCP-Entwicklung, Wien"
+      },
+      "description": {
+        "en": "Ing. Fabian Franz Steiner BSc. – independent Automation Consultant in Vienna: MCP server development, AI integration and M365/Azure automation. Including an online CV.",
+        "de": "Ing. Fabian Franz Steiner BSc. – selbstständiger Automation Consultant in Wien: MCP-Server-Entwicklung, KI-Integration und M365/Azure-Automatisierung. Mit Online-Lebenslauf."
+      }
+    },
+    "imprint": {
+      "title": {
+        "en": "Imprint · Ing. Fabian Franz Steiner BSc.",
+        "de": "Impressum · Ing. Fabian Franz Steiner BSc."
+      },
+      "description": {
+        "en": "Imprint (legal notice) for Ing. Fabian Franz Steiner BSc., Automation Consultant in Vienna.",
+        "de": "Impressum von Ing. Fabian Franz Steiner BSc., Automation Consultant in Wien."
+      }
+    },
+    "privacy": {
+      "title": {
+        "en": "Privacy Policy · Ing. Fabian Franz Steiner BSc.",
+        "de": "Datenschutzerklärung · Ing. Fabian Franz Steiner BSc."
+      },
+      "description": {
+        "en": "Privacy policy for the website of Ing. Fabian Franz Steiner BSc., Automation Consultant in Vienna.",
+        "de": "Datenschutzerklärung der Website von Ing. Fabian Franz Steiner BSc., Automation Consultant in Wien."
+      }
+    },
+    "cv": {
+      "title": {
+        "en": "CV · Ing. Fabian Franz Steiner BSc.",
+        "de": "Lebenslauf · Ing. Fabian Franz Steiner BSc."
+      },
+      "description": {
+        "en": "Curriculum vitae of Ing. Fabian Franz Steiner BSc., Automation Consultant in Vienna: experience, education, skills and certifications.",
+        "de": "Lebenslauf von Ing. Fabian Franz Steiner BSc., Automation Consultant in Wien: Berufserfahrung, Ausbildung, Kenntnisse und Zertifizierungen."
+      }
+    },
+    "notFound": {
+      "title": { "en": "Page not found", "de": "Seite nicht gefunden" },
+      "text": {
+        "en": "This page does not exist (anymore). Perhaps the link is outdated.",
+        "de": "Diese Seite gibt es nicht (mehr). Vielleicht ist der Link veraltet."
+      },
+      "button": { "en": "To the homepage", "de": "Zur Startseite" }
+    }
+  },
+
+  "cv": {
+    "title": { "en": "Curriculum Vitae", "de": "Lebenslauf" },
+    "profile": { "en": "Profile", "de": "Profil" },
+    "download": { "en": "Download as PDF", "de": "Als PDF herunterladen" },
+    "pdf": {
+      "en": "download/CV_Fabian_Steiner.pdf",
+      "de": "download/Lebenslauf_Fabian_Steiner.pdf"
+    },
+    "website": { "en": "Website", "de": "Website" }
+  },
+
+  "nav": [
+    { "id": "about", "label": { "en": "About", "de": "Über mich" } },
+    { "id": "services", "label": { "en": "Services", "de": "Angebot" } },
+    { "id": "experience", "label": { "en": "Experience", "de": "Berufserfahrung" } },
+    { "id": "education", "label": { "en": "Education", "de": "Ausbildung" } },
+    { "id": "skills", "label": { "en": "Skills", "de": "Kenntnisse" } },
+    { "id": "projects", "label": { "en": "Projects", "de": "Projekte" } },
+    { "id": "contributions", "label": { "en": "Contributions", "de": "Beiträge" } },
+    { "id": "interests", "label": { "en": "Interests", "de": "Interessen" } },
+    { "id": "awards", "label": { "en": "Certifications", "de": "Zertifizierungen" } },
+    { "id": "documents", "label": { "en": "Documents", "de": "Dokumente" } },
+    { "id": "contact", "label": { "en": "Contact", "de": "Kontakt" } }
+  ],
+
+  "social": [
+    {
+      "href": "https://www.linkedin.com/in/fabian-steiner-574111318/",
+      "icon": "fab fa-linkedin",
+      "label": "LinkedIn"
+    },
+    {
+      "href": "https://www.xing.com/profile/Fabian_SteinerBSc/cv",
+      "icon": "fab fa-xing",
+      "label": "Xing"
+    },
+    { "href": "https://github.com/fasteiner", "icon": "fab fa-github", "label": "GitHub" }
+  ],
+
+  "services": {
+    "title": { "en": "What I Offer", "de": "Mein Angebot" },
+    "lead": {
+      "en": "As an independent Automation Consultant I help teams replace repetitive, error-prone manual work with reliable automation. Whether it's a single script or a platform-wide integration, here's how we can work together.",
+      "de": "Als selbstständiger Automation Consultant helfe ich Teams, wiederkehrende und fehleranfällige Handarbeit durch verlässliche Automatisierung zu ersetzen. Ob ein einzelnes Skript oder eine plattformübergreifende Integration – so können wir zusammenarbeiten."
+    },
+    "deliveryNote": {
+      "en": "Some services I deliver directly; others are provided in partnership with techwork data GmbH, where I work as a subcontractor — each card is labelled accordingly.",
+      "de": "Einige Leistungen erbringe ich direkt, andere in Partnerschaft mit der techwork data GmbH, für die ich als Subcontractor tätig bin — jede Karte ist entsprechend gekennzeichnet."
+    },
+    "viaLabel": { "en": "via techwork data GmbH", "de": "über techwork data GmbH" },
+    "viaHref": "https://www.techwork.at/",
+    "cta": {
+      "text": {
+        "en": "Does any of this fit what you're planning? Let's talk.",
+        "de": "Passt etwas davon zu Ihrem Vorhaben? Lassen Sie uns sprechen."
+      },
+      "label": { "en": "Get in touch", "de": "Kontakt aufnehmen" }
+    },
+    "items": [
+      {
+        "icon": "fas fa-diagram-project",
+        "delivery": "direct",
+        "title": { "en": "MCP Server Development", "de": "MCP-Server-Entwicklung" },
+        "desc": {
+          "en": "I connect your systems and APIs to AI assistants via the Model Context Protocol (MCP) — in Node.js/TypeScript or Python. Your team asks the assistant directly for data from your systems instead of hunting it down.",
+          "de": "Ich binde Ihre Systeme und APIs über das Model Context Protocol (MCP) an KI-Assistenten an – in Node.js/TypeScript oder Python. Ihr Team fragt den Assistenten direkt nach Daten aus Ihren Systemen, statt sie zusammenzusuchen."
+        },
+        "points": [
+          {
+            "en": "Scoping: which tools and data the assistant really needs",
+            "de": "Scoping: welche Tools und Daten der Assistent wirklich braucht"
+          },
+          {
+            "en": "Connecting M365/Microsoft Graph, REST APIs, databases and line-of-business apps",
+            "de": "Anbindung von M365/Microsoft Graph, REST-APIs, Datenbanken und Fachanwendungen"
+          },
+          {
+            "en": "Authentication (OAuth, API keys), local (stdio) or remote (HTTP) operation, tests, docs and handover",
+            "de": "Authentifizierung (OAuth, API-Keys), Betrieb lokal (stdio) oder remote (HTTP), Tests, Doku und Übergabe"
+          }
+        ]
+      },
+      {
+        "icon": "fas fa-chalkboard-user",
+        "delivery": "direct",
+        "title": { "en": "AI Workshops for SMEs", "de": "KI-Workshops für KMU" },
+        "desc": {
+          "en": "Hands-on workshops on how your team uses AI assistants sensibly in daily work — remote or on-site in Vienna. On request, a technical track for developer teams.",
+          "de": "Praxisnahe Workshops, wie Ihr Team KI-Assistenten im Arbeitsalltag sinnvoll einsetzt – remote oder vor Ort in Wien. Auf Wunsch eine technische Variante für Entwicklerteams."
+        },
+        "points": [
+          {
+            "en": "Practical use cases in daily work and effective prompting",
+            "de": "Sinnvolle Einsatzfälle im Arbeitsalltag und gutes Prompting"
+          },
+          {
+            "en": "Data protection, limits and responsible use",
+            "de": "Datenschutz, Grenzen und verantwortungsvoller Umgang"
+          },
+          {
+            "en": "Optional for developer teams: building your own MCP servers",
+            "de": "Optional für Entwicklerteams: eigene MCP-Server bauen"
+          }
+        ]
+      },
+      {
+        "icon": "fas fa-robot",
+        "delivery": "direct",
+        "title": { "en": "Automation Consulting", "de": "Automatisierungsberatung" },
+        "desc": {
+          "en": "From a recurring manual task to a fully automated workflow — designed, built and documented in PowerShell or Python.",
+          "de": "Von der wiederkehrenden Handarbeit zum vollautomatisierten Workflow – konzipiert, umgesetzt und dokumentiert in PowerShell oder Python."
+        },
+        "points": [
+          {
+            "en": "PowerShell & Python automation",
+            "de": "Automatisierung mit PowerShell & Python"
+          },
+          { "en": "Process analysis & tool selection", "de": "Prozessanalyse & Werkzeugauswahl" },
+          { "en": "Maintainable, documented scripts", "de": "Wartbare, dokumentierte Skripte" }
+        ]
+      },
+      {
+        "icon": "fas fa-cloud",
+        "delivery": "direct",
+        "title": { "en": "Cloud & M365 Integration", "de": "Cloud- & M365-Integration" },
+        "desc": {
+          "en": "Connect and automate your Microsoft 365 and Azure landscape — from identity to Logic Apps and Azure Automation.",
+          "de": "Verbinden und automatisieren Sie Ihre Microsoft-365- und Azure-Landschaft – von Identitäten bis zu Logic Apps und Azure Automation."
+        },
+        "points": [
+          { "en": "Azure integrations & Logic Apps", "de": "Azure-Integrationen & Logic Apps" },
+          {
+            "en": "Entra ID / Active Directory automation",
+            "de": "Entra-ID- / Active-Directory-Automatisierung"
+          },
+          { "en": "Microsoft Graph & SSO (SAML)", "de": "Microsoft Graph & SSO (SAML)" }
+        ]
+      },
+      {
+        "icon": "fas fa-headset",
+        "delivery": "techwork",
+        "title": { "en": "ITSM & Xurrent (4me)", "de": "ITSM & Xurrent (4me)" },
+        "desc": {
+          "en": "Certified Xurrent administration: workflow design, automation rules, knowledge-base tooling and API integrations.",
+          "de": "Zertifizierte Xurrent-Administration: Workflow-Design, Automation Rules, Knowledge-Base-Tools und API-Integrationen."
+        },
+        "points": [
+          { "en": "Workflow & form design", "de": "Workflow- & Formulardesign" },
+          { "en": "Automation rules & UI extensions", "de": "Automation Rules & UI-Erweiterungen" },
+          {
+            "en": "GraphQL (Xurrent/4me) integrations",
+            "de": "GraphQL-Integrationen (Xurrent/4me)"
+          }
+        ]
+      },
+      {
+        "icon": "fas fa-code-branch",
+        "delivery": "direct",
+        "title": { "en": "CI/CD & DevOps", "de": "CI/CD & DevOps" },
+        "desc": {
+          "en": "Build, test and deploy pipelines that run themselves — with Jenkins, GitHub Actions and infrastructure scripting.",
+          "de": "Build-, Test- und Deployment-Pipelines, die sich selbst ausführen – mit Jenkins, GitHub Actions und Infrastruktur-Scripting."
+        },
+        "points": [
+          {
+            "en": "Jenkins & GitHub Actions pipelines",
+            "de": "Jenkins- & GitHub-Actions-Pipelines"
+          },
+          {
+            "en": "PowerShell module CI/CD (Sampler)",
+            "de": "CI/CD für PowerShell-Module (Sampler)"
+          },
+          {
+            "en": "Release & versioning automation",
+            "de": "Release- & Versionierungs-Automatisierung"
+          }
+        ]
+      },
+      {
+        "icon": "fas fa-plug",
+        "delivery": "techwork",
+        "title": { "en": "API & Integration Engineering", "de": "API- & Integrations-Engineering" },
+        "desc": {
+          "en": "Make your tools talk to each other. REST and GraphQL integrations across the platforms your business already runs on.",
+          "de": "Bringen Sie Ihre Tools zum Sprechen. REST- und GraphQL-Integrationen über die Plattformen, die Sie bereits nutzen."
+        },
+        "points": [
+          { "en": "REST & GraphQL API scripting", "de": "REST- & GraphQL-API-Scripting" },
+          { "en": "Jira & Azure DevOps integrations", "de": "Jira- & Azure-DevOps-Integrationen" },
+          { "en": "Big Data / ETL integrations", "de": "Big-Data- / ETL-Integrationen" }
+        ]
+      },
+      {
+        "icon": "fas fa-laptop-code",
+        "delivery": "techwork",
+        "title": { "en": "Web Application Development", "de": "Webanwendungs-Entwicklung" },
+        "desc": {
+          "en": "Lightweight internal tools and web apps built on and hosted with the techwork automator, putting your automation behind a clean, usable interface.",
+          "de": "Schlanke interne Tools und Webanwendungen auf Basis des techwork automator – darauf entwickelt und gehostet, die Ihre Automatisierung hinter eine klare, nutzbare Oberfläche bringen."
+        },
+        "points": [
+          { "en": "Internal tools & dashboards", "de": "Interne Tools & Dashboards" },
+          {
+            "en": "JavaScript / TypeScript front-ends",
+            "de": "JavaScript- / TypeScript-Frontends"
+          },
+          {
+            "en": "Built & hosted on the techwork automator",
+            "de": "Entwickelt & gehostet auf dem techwork automator"
+          }
+        ]
+      }
+    ]
+  },
+
+  "experience": {
+    "title": { "en": "Experience", "de": "Berufserfahrung" },
+    "items": [
+      {
+        "role": {
+          "en": "Independent Automation Consultant",
+          "de": "Selbstständiger Automation Consultant"
+        },
+        "org": { "name": { "en": "Self-employed", "de": "Selbstständig" } },
+        "date": { "en": "December 2025 – now", "de": "Dezember 2025 – heute" },
+        "bullets": [
+          {
+            "en": "Developing MCP servers (Model Context Protocol) in Node.js/TypeScript and Python to connect in-house systems and APIs to AI assistants",
+            "de": "Entwicklung von MCP-Servern (Model Context Protocol) in Node.js/TypeScript und Python zur Anbindung eigener Systeme und APIs an KI-Assistenten"
+          },
+          {
+            "en": "Automation consulting and programming in PowerShell and Python for Microsoft 365 and Azure scenarios",
+            "de": "Automatisierungsberatung und -programmierung in PowerShell und Python für Microsoft-365- und Azure-Szenarien"
+          },
+          {
+            "en": "Azure integrations, Logic Apps, Azure Automation, and API scripting for cloud and on-premises workflows",
+            "de": "Azure-Integrationen, Logic Apps, Azure Automation und API-Scripting für Cloud- und On-Premises-Workflows"
+          },
+          {
+            "en": "Jenkins support, CI/CD automation, GitHub Actions, and infrastructure scripting",
+            "de": "Jenkins-Support, CI/CD-Automatisierung, GitHub Actions und Infrastruktur-Scripting"
+          },
+          {
+            "en": "Active Directory and Entra ID automation, SAML/SSO configuration, and identity-driven process design",
+            "de": "Automatisierung von Active Directory und Entra ID, SAML/SSO-Konfiguration und identitätsbasiertes Prozessdesign"
+          }
+        ]
+      },
+      {
+        "role": {
+          "en": "Automation Consultant (Subcontractor)",
+          "de": "Automation Consultant (Subunternehmer)"
+        },
+        "org": {
+          "name": { "en": "techwork data GmbH", "de": "techwork data GmbH" },
+          "href": "https://www.techwork.at/"
+        },
+        "date": { "en": "December 2025 – now", "de": "Dezember 2025 – heute" },
+        "bullets": [
+          {
+            "en": "Design and delivery of <a href='https://www.techwork.at/automator/' rel='noopener noreferrer' target='_blank'>techwork automator</a> solutions aligned to customer processes",
+            "de": "Konzeption und Umsetzung von <a href='https://www.techwork.at/automator/' rel='noopener noreferrer' target='_blank'>techwork automator</a>-Lösungen, abgestimmt auf die Kundenprozesse"
+          },
+          {
+            "en": "M365 and cross-platform integrations",
+            "de": "M365- und plattformübergreifende Integrationen"
+          },
+          { "en": "Web application development", "de": "Entwicklung von Webanwendungen" },
+          {
+            "en": "Consulting for Xurrent and Freshdesk platforms, including workflow automation and integrations",
+            "de": "Beratung zu den Plattformen Xurrent und Freshdesk, einschließlich Workflow-Automatisierung und Integrationen"
+          },
+          {
+            "en": "Extensive JavaScript automation scripting on the <a href='https://docs.automator.at/' rel='noopener noreferrer' target='_blank'>techwork automator</a> platform",
+            "de": "Umfangreiches Automatisierungs-Scripting in JavaScript auf der <a href='https://docs.automator.at/' rel='noopener noreferrer' target='_blank'>techwork automator</a>-Plattform"
+          },
+          {
+            "en": "Xurrent ITSM implementations: approval workflows, knowledge article automation, and UI extensions",
+            "de": "Xurrent-ITSM-Implementierungen: Genehmigungs-Workflows, Automatisierung von Knowledge-Artikeln und UI-Erweiterungen"
+          },
+          {
+            "en": "GraphQL-based platform integrations (Xurrent/4me API)",
+            "de": "GraphQL-basierte Plattformintegrationen (Xurrent/4me-API)"
+          },
+          {
+            "en": "Jira and Azure DevOps integrations",
+            "de": "Jira- und Azure-DevOps-Integrationen"
+          },
+          {
+            "en": "ITSM deployments for enterprise customers across Austria and Europe",
+            "de": "ITSM-Einführungen für Enterprise-Kunden in Österreich und Europa"
+          }
+        ]
+      },
+      {
+        "role": { "en": "IT Automation Engineer", "de": "IT Automation Engineer" },
+        "org": {
+          "name": { "en": "TTTech Computertechnik AG", "de": "TTTech Computertechnik AG" },
+          "href": "https://www.tttech.com/"
+        },
+        "date": { "en": "June 2022 – December 2025", "de": "Juni 2022 – Dezember 2025" },
+        "bullets": [
+          {
+            "en": "Agent creation in Copilot Studio",
+            "de": "Erstellung von Agenten in Copilot Studio"
+          },
+          {
+            "en": "Automation Ticket System Integration",
+            "de": "Automatisierte Ticketsystem-Integration"
+          },
+          {
+            "en": "Automation using PowerShell, Python, Groovy, Logic Apps, etc.",
+            "de": "Automatisierung mit PowerShell, Python, Groovy, Logic Apps usw."
+          },
+          {
+            "en": "<a href='https://www.techwork.at/automator/' rel='noopener noreferrer' target='_blank'>techwork automator</a> (4me Frontend Automation)",
+            "de": "<a href='https://www.techwork.at/automator/' rel='noopener noreferrer' target='_blank'>techwork automator</a> (4me-Frontend-Automatisierung)"
+          },
+          { "en": "Jenkins Management", "de": "Jenkins-Management" },
+          { "en": "Active Directory Automation", "de": "Active-Directory-Automatisierung" },
+          {
+            "en": "VCenter Administration + Automation",
+            "de": "vCenter-Administration + Automatisierung"
+          },
+          { "en": "Automation using Microsoft Graph", "de": "Automatisierung mit Microsoft Graph" },
+          { "en": "Au2mator Administration", "de": "Au2mator-Administration" },
+          {
+            "en": "Administration of Active Directory, Exchange, and Azure",
+            "de": "Administration von Active Directory, Exchange und Azure"
+          },
+          {
+            "en": "<a href='https://www.xurrent.com/' rel='noopener noreferrer' target='_blank'>Xurrent (4me)</a> / Ticket System Administration (Workflow and Form Design, Automation)",
+            "de": "<a href='https://www.xurrent.com/' rel='noopener noreferrer' target='_blank'>Xurrent (4me)</a> / Ticketsystem-Administration (Workflow- und Formulardesign, Automatisierung)"
+          }
+        ]
+      },
+      {
+        "role": { "en": "IT Service Desk Engineer", "de": "IT Service Desk Engineer" },
+        "org": {
+          "name": { "en": "TTTech Computertechnik AG", "de": "TTTech Computertechnik AG" },
+          "href": "https://www.tttech.com/"
+        },
+        "date": { "en": "August 2020 – May 2022", "de": "August 2020 – Mai 2022" },
+        "bullets": [
+          { "en": "Phone Support & Dispatching", "de": "Telefon-Support & Dispatching" },
+          { "en": "Computer Setup", "de": "Computer-Setup" },
+          {
+            "en": "Permission Management (SVN, AD, Linux File Server, 4me, Kaba)",
+            "de": "Berechtigungsverwaltung (SVN, AD, Linux-Fileserver, 4me, Kaba)"
+          },
+          {
+            "en": "Exchange Management (Mailbox & Contact Management)",
+            "de": "Exchange-Management (Postfach- & Kontaktverwaltung)"
+          },
+          {
+            "en": "Intune Management (Policies & Apps)",
+            "de": "Intune-Management (Richtlinien & Apps)"
+          },
+          { "en": "Phone Setup & Preparation", "de": "Telefon-Einrichtung & -Vorbereitung" },
+          {
+            "en": "Ticket System Administration (Workflows, Forms, Service Catalogue, Asset Management, Automation)",
+            "de": "Ticketsystem-Administration (Workflows, Formulare, Servicekatalog, Asset-Management, Automatisierung)"
+          },
+          {
+            "en": "Backend Automation (PowerShell, Jenkins)",
+            "de": "Backend-Automatisierung (PowerShell, Jenkins)"
+          }
+        ]
+      }
+    ],
+    "earlier": {
+      "title": { "en": "Earlier positions", "de": "Frühere Stationen" },
+      "items": [
+        {
+          "role": { "en": "Junior System Engineer", "de": "Junior System Engineer" },
+          "org": {
+            "name": { "en": "CP-Consult Bugram GmbH", "de": "CP-Consult Bugram GmbH" },
+            "href": "http://www.cp-consult.at/"
+          },
+          "date": { "en": "August 2019 – February 2020", "de": "August 2019 – Februar 2020" },
+          "bullets": [
+            { "en": "Network Design and Configuration", "de": "Netzwerkdesign und -konfiguration" },
+            { "en": "DIVOS Configuration", "de": "DIVOS-Konfiguration" },
+            {
+              "en": "SQL View and Procedure Development",
+              "de": "Entwicklung von SQL-Views und -Prozeduren"
+            },
+            {
+              "en": "Active Directory Administration (GPOs, DFS, Password Policies, etc.)",
+              "de": "Active-Directory-Administration (GPOs, DFS, Passwortrichtlinien usw.)"
+            },
+            { "en": "VCenter Setup + Administration", "de": "vCenter-Einrichtung + Administration" }
+          ]
+        },
+        {
+          "role": { "en": "Recruit", "de": "Grundwehrdiener" },
+          "org": {
+            "name": { "en": "Austrian Armed Forces", "de": "Österreichisches Bundesheer" },
+            "href": "http://www.bundesheer.at/"
+          },
+          "date": { "en": "October 2018 – March 2019", "de": "Oktober 2018 – März 2019" }
+        },
+        {
+          "role": { "en": "Network Administrator", "de": "Netzwerkadministrator" },
+          "org": { "name": { "en": "Christian Lewold", "de": "Christian Lewold" } },
+          "date": { "en": "December 2018", "de": "Dezember 2018" },
+          "summary": {
+            "en": "Configuration of the company network",
+            "de": "Konfiguration des Firmennetzwerks"
+          }
+        },
+        {
+          "role": { "en": "IT Staff", "de": "IT-Mitarbeiter" },
+          "org": {
+            "name": {
+              "en": "FCP Fritsch, Chiari & Partner ZT GmbH",
+              "de": "FCP Fritsch, Chiari & Partner ZT GmbH"
+            },
+            "href": "http://www.fcp.at"
+          },
+          "date": { "en": "August 2018 – September 2018", "de": "August 2018 – September 2018" },
+          "summary": {
+            "en": "Network Administration, Web Development, Monitoring, Windows 10 Migration, Virtualisation and IT Support",
+            "de": "Netzwerkadministration, Webentwicklung, Monitoring, Windows-10-Migration, Virtualisierung und IT-Support"
+          }
+        },
+        {
+          "role": { "en": "Programmer and Designer", "de": "Programmierer und Designer" },
+          "org": {
+            "name": { "en": "SGREENING (Diploma project)", "de": "SGREENING (Diplomarbeit)" }
+          },
+          "date": { "en": "September 2017 – May 2018", "de": "September 2017 – Mai 2018" },
+          "summary": {
+            "en": "Diploma project: Development of a Server Room Monitoring System",
+            "de": "Diplomarbeit: Entwicklung eines Serverraum-Überwachungssystems"
+          }
+        },
+        {
+          "role": { "en": "IT Staff", "de": "IT-Mitarbeiter" },
+          "org": {
+            "name": {
+              "en": "FCP Fritsch, Chiari & Partner ZT GmbH",
+              "de": "FCP Fritsch, Chiari & Partner ZT GmbH"
+            },
+            "href": "http://www.fcp.at"
+          },
+          "date": { "en": "August 2017", "de": "August 2017" },
+          "summary": {
+            "en": "Network Administration, Development of a Network Monitoring System, Preparing the Windows 10 Migration, Python Programming and Database Development",
+            "de": "Netzwerkadministration, Entwicklung eines Netzwerk-Monitoring-Systems, Vorbereitung der Windows-10-Migration, Python-Programmierung und Datenbankentwicklung"
+          }
+        },
+        {
+          "role": { "en": "Software Developer", "de": "Softwareentwickler" },
+          "org": {
+            "name": { "en": "Gebrüder Aschauer GnbR", "de": "Gebrüder Aschauer GnbR" },
+            "href": "http://www.bauernhofmilch.at"
+          },
+          "date": { "en": "March 2017 – April 2017", "de": "März 2017 – April 2017" },
+          "summary": {
+            "en": "Development of a tool to track medicine use on cows",
+            "de": "Entwicklung eines Tools zur Erfassung des Medikamenteneinsatzes bei Kühen"
+          }
+        },
+        {
+          "role": { "en": "IT Staff", "de": "IT-Mitarbeiter" },
+          "org": {
+            "name": {
+              "en": "FCP Fritsch, Chiari & Partner ZT GmbH",
+              "de": "FCP Fritsch, Chiari & Partner ZT GmbH"
+            },
+            "href": "http://www.fcp.at"
+          },
+          "date": { "en": "18.11, 2.12, 8. – 11.12.2016", "de": "18.11., 2.12., 8.–11.12.2016" },
+          "summary": {
+            "en": "Supporting the relocation of FCP: Configuring network devices, arranging workstations, configuring printers and beamers, wiring a server room and structured testing",
+            "de": "Unterstützung beim Umzug von FCP: Konfiguration von Netzwerkgeräten, Einrichten von Arbeitsplätzen, Konfiguration von Druckern und Beamern, Verkabelung eines Serverraums und strukturiertes Testen"
+          }
+        },
+        {
+          "role": { "en": "IT Staff", "de": "IT-Mitarbeiter" },
+          "org": {
+            "name": {
+              "en": "FCP Fritsch, Chiari & Partner ZT GmbH",
+              "de": "FCP Fritsch, Chiari & Partner ZT GmbH"
+            },
+            "href": "http://www.fcp.at"
+          },
+          "date": { "en": "August 2016", "de": "August 2016" },
+          "summary": {
+            "en": "Network Administration, Development of a Sensor System, Python Programming, Database Development and IT Support",
+            "de": "Netzwerkadministration, Entwicklung eines Sensorsystems, Python-Programmierung, Datenbankentwicklung und IT-Support"
+          }
+        },
+        {
+          "role": { "en": "Supply Chain Management", "de": "Supply Chain Management" },
+          "org": {
+            "name": { "en": "TTTech Computertechnik AG", "de": "TTTech Computertechnik AG" },
+            "href": "https://www.tttech.com/"
+          },
+          "date": { "en": "July 2015 – August 2015", "de": "Juli 2015 – August 2015" },
+          "summary": {
+            "en": "Assembling and flashing / programming network devices, repairing and packing products, and visual quality control",
+            "de": "Montage und Flashen / Programmieren von Netzwerkgeräten, Reparatur und Verpackung von Produkten sowie optische Qualitätskontrolle"
+          }
+        }
+      ]
+    }
+  },
+
+  "education": {
+    "title": { "en": "Education", "de": "Ausbildung" },
+    "items": [
+      {
+        "school": { "name": "FH Technikum Wien", "href": "https://www.technikum-wien.at/en/" },
+        "subtitle": {
+          "en": "University of Applied Sciences | Technikum Wien",
+          "de": "Fachhochschule | Technikum Wien"
+        },
+        "detail": {
+          "text": {
+            "en": "Bachelor – Information and Communication Systems and Services",
+            "de": "Bachelor – Information and Communication Systems and Services"
+          },
+          "href": "https://www.technikum-wien.at/en/programs/bachelor-information-and-communication-systems-and-services/"
+        },
+        "date": { "en": "2021 – 2023", "de": "2021 – 2023" }
+      },
+      {
+        "school": { "name": "TU Wien", "href": "https://www.tuwien.at/en/" },
+        "subtitle": { "en": "Technical University of Vienna", "de": "Technische Universität Wien" },
+        "detail": {
+          "text": {
+            "en": "Bachelor's Programme Medical Informatics",
+            "de": "Bachelorstudium Medizinische Informatik"
+          }
+        },
+        "date": { "en": "2019 – 2021", "de": "2019 – 2021" }
+      },
+      {
+        "school": { "name": "HTL Rennweg", "href": "https://www.htl.rennweg.at/" },
+        "subtitle": {
+          "en": "School for higher technical education",
+          "de": "Höhere technische Lehranstalt"
+        },
+        "detail": {
+          "text": {
+            "en": "IT School with focus on Networking and Security",
+            "de": "IT-Schule mit Schwerpunkt Netzwerktechnik und Security"
+          }
+        },
+        "date": { "en": "2013 – 2018", "de": "2013 – 2018" }
+      }
+    ]
+  },
+
+  "skills": {
+    "title": { "en": "Skills", "de": "Kenntnisse" },
+    "groups": [
+      {
+        "name": { "en": "Programming Languages", "de": "Programmiersprachen" },
+        "icons": [
+          { "icon": "fas fa-terminal", "label": "PowerShell" },
+          { "icon": "fab fa-python", "label": "Python" },
+          { "icon": "fab fa-js", "label": "TypeScript / JavaScript" },
+          { "icon": "fab fa-node-js", "label": "Node.js" },
+          { "icon": "fas fa-database", "label": "SQL / MySQL" },
+          { "icon": "fab fa-html5", "label": "HTML / CSS" },
+          { "icon": "fab fa-php", "label": "PHP" },
+          { "icon": "fab fa-java", "label": "Java" }
+        ],
+        "items": [
+          { "en": "Groovy", "de": "Groovy" },
+          { "en": "bash", "de": "bash" }
+        ]
+      },
+      {
+        "name": { "en": "AI & Integration", "de": "KI & Integration" },
+        "items": [
+          { "en": "Model Context Protocol (MCP)", "de": "Model Context Protocol (MCP)" },
+          { "en": "Copilot Studio", "de": "Copilot Studio" },
+          { "en": "Microsoft Graph", "de": "Microsoft Graph" },
+          { "en": "REST & GraphQL APIs", "de": "REST- & GraphQL-APIs" }
+        ]
+      },
+      {
+        "name": { "en": "Environments", "de": "Umgebungen" },
+        "items": [
+          { "en": "Active Directory", "de": "Active Directory" },
+          { "en": "Ansible", "de": "Ansible" },
+          { "en": "Azure / Entra", "de": "Azure / Entra" },
+          {
+            "en": "Azure Logic Apps & Azure Automation",
+            "de": "Azure Logic Apps & Azure Automation"
+          },
+          { "en": "Exchange", "de": "Exchange" },
+          { "en": "Cisco", "de": "Cisco" },
+          { "en": "DIVOS", "de": "DIVOS" },
+          { "en": "Linux", "de": "Linux" },
+          { "en": "Windows", "de": "Windows" }
+        ]
+      },
+      {
+        "name": { "en": "Tools", "de": "Werkzeuge" },
+        "items": [
+          { "en": "techwork automator", "de": "techwork automator" },
+          { "en": "Jenkins", "de": "Jenkins" },
+          { "en": "GitHub Actions", "de": "GitHub Actions" },
+          { "en": "Docker", "de": "Docker" },
+          { "en": "Xurrent (4me) & Freshdesk", "de": "Xurrent (4me) & Freshdesk" },
+          { "en": "Jira & Azure DevOps", "de": "Jira & Azure DevOps" },
+          { "en": "Office, Microsoft Project & Visio", "de": "Office, Microsoft Project & Visio" },
+          {
+            "en": "Adobe (Photoshop, Illustrator, InDesign)",
+            "de": "Adobe (Photoshop, Illustrator, InDesign)"
+          }
+        ]
+      },
+      {
+        "name": { "en": "Languages", "de": "Sprachen" },
+        "items": [
+          { "en": "German (native)", "de": "Deutsch (Muttersprache)" },
+          { "en": "English", "de": "Englisch" },
+          { "en": "Italian (A1)", "de": "Italienisch (A1)" }
+        ]
+      },
+      {
+        "name": { "en": "Driving Licences", "de": "Führerscheine" },
+        "items": [
+          { "en": "B", "de": "B" },
+          { "en": "A", "de": "A" }
+        ]
+      }
+    ]
+  },
+
+  "projects": {
+    "title": { "en": "Projects", "de": "Projekte" },
+    "items": [
+      {
+        "title": "Xurrent-Helpers",
+        "icon": "fas fa-terminal",
+        "primaryHref": "https://github.com/fasteiner/Xurrent-Helpers",
+        "repo": "https://github.com/fasteiner/Xurrent-Helpers",
+        "desc": {
+          "en": "A PowerShell module to automate Xurrent (4me) administration, including round-trip Markdown ↔ CSV import/export of knowledge articles.",
+          "de": "Ein PowerShell-Modul zur Automatisierung der Xurrent-(4me-)Administration, inklusive verlustfreiem Markdown-↔-CSV-Import/-Export von Knowledge-Artikeln."
+        },
+        "button": {
+          "label": { "en": "View on PowerShell Gallery", "de": "Auf PowerShell Gallery ansehen" },
+          "href": "https://www.powershellgallery.com/packages/XurrentHelpers/"
+        },
+        "package": { "registry": "psgallery", "id": "XurrentHelpers" }
+      },
+      {
+        "title": "Sampler.CustomTasks",
+        "icon": "fas fa-gears",
+        "primaryHref": "https://github.com/tsubotitsch/Sampler.CustomTasks",
+        "repo": "https://github.com/tsubotitsch/Sampler.CustomTasks",
+        "desc": {
+          "en": "A CI/CD PowerShell module providing custom build tasks for the Sampler build framework.",
+          "de": "Ein CI/CD-PowerShell-Modul mit benutzerdefinierten Build-Tasks für das Sampler-Build-Framework."
+        },
+        "button": {
+          "label": { "en": "View on PowerShell Gallery", "de": "Auf PowerShell Gallery ansehen" },
+          "href": "https://www.powershellgallery.com/packages/Sampler.CustomTasks/"
+        },
+        "package": { "registry": "psgallery", "id": "Sampler.CustomTasks" }
+      },
+      {
+        "title": "Notion PowerShell Module",
+        "image": "/img/projects/tsnotion.webp",
+        "imageAlt": "Notion PowerShell Module Logo",
+        "primaryHref": "https://www.powershellgallery.com/packages/Notion/",
+        "repo": "https://github.com/fasteiner/Notion",
+        "desc": {
+          "en": "A PowerShell module to work with Notion APIs.",
+          "de": "Ein PowerShell-Modul für die Arbeit mit den Notion-APIs."
+        },
+        "button": {
+          "label": { "en": "View on PowerShell Gallery", "de": "Auf PowerShell Gallery ansehen" },
+          "href": "https://www.powershellgallery.com/packages/Notion/"
+        },
+        "package": { "registry": "psgallery", "id": "Notion" }
+      },
+      {
+        "title": "Brevo PowerShell Module",
+        "image": "/img/projects/brevo-powershell.webp",
+        "imageAlt": "Brevo PowerShell Module Logo",
+        "primaryHref": "https://www.powershellgallery.com/packages/Brevo/",
+        "repo": "https://github.com/tsubotitsch/Brevo",
+        "desc": {
+          "en": "A PowerShell module to integrate with Brevo (formerly Sendinblue).",
+          "de": "Ein PowerShell-Modul zur Anbindung an Brevo (ehemals Sendinblue)."
+        },
+        "button": {
+          "label": { "en": "View on PowerShell Gallery", "de": "Auf PowerShell Gallery ansehen" },
+          "href": "https://www.powershellgallery.com/packages/Brevo/"
+        },
+        "package": { "registry": "psgallery", "id": "Brevo" }
+      },
+      {
+        "title": "PSImageConverter",
+        "icon": "fas fa-images",
+        "primaryHref": "https://www.powershellgallery.com/packages/PSImageConverter/",
+        "repo": "https://github.com/fasteiner/PSImageConverter",
+        "desc": {
+          "en": "A cross-platform PowerShell module that converts HEIC/HEIF and other images to JPEG, PNG, WebP, AVIF, JPEG XL, TIFF, BMP and GIF, and writes HEIC with the encoder of the operating system. Pipeline-friendly and keeps metadata and colour profiles where the target format can store them; reading and every other format need no codec installation. Available on the PowerShell Gallery.",
+          "de": "Ein plattformübergreifendes PowerShell-Modul, das HEIC/HEIF- und andere Bilder nach JPEG, PNG, WebP, AVIF, JPEG XL, TIFF, BMP und GIF konvertiert und HEIC mit dem Encoder des Betriebssystems schreibt. Pipeline-fähig und behält Metadaten und Farbprofile, soweit das Zielformat sie speichern kann; zum Lesen und für alle anderen Formate ist keine Codec-Installation nötig. In der PowerShell Gallery verfügbar."
+        },
+        "button": {
+          "label": { "en": "View on PowerShell Gallery", "de": "Auf PowerShell Gallery ansehen" },
+          "href": "https://www.powershellgallery.com/packages/PSImageConverter/"
+        },
+        "package": { "registry": "psgallery", "id": "PSImageConverter" }
+      },
+      {
+        "title": "Xurrent Python Module",
+        "image": "img/XurrentPython.webp",
+        "imageAlt": "Xurrent Python Module Logo",
+        "primaryHref": "https://pypi.org/project/xurrent/",
+        "repo": "https://github.com/fasteiner/xurrent-python",
+        "desc": {
+          "en": "A Python library to interface with Xurrent API.",
+          "de": "Eine Python-Bibliothek zur Anbindung an die Xurrent-API."
+        },
+        "button": {
+          "label": { "en": "View on PyPI", "de": "Auf PyPI ansehen" },
+          "href": "https://pypi.org/project/xurrent/"
+        },
+        "package": { "registry": "pypi", "id": "xurrent" }
+      }
+    ]
+  },
+
+  "contributions": {
+    "title": { "en": "Open-Source Contributions", "de": "Open-Source-Beiträge" },
+    "lead": {
+      "en": "Projects by others that I actively contribute to.",
+      "de": "Projekte anderer, an denen ich aktiv mitentwickle."
+    },
+    "contributedLabel": { "en": "My contributions", "de": "Meine Beiträge" },
+    "items": [
+      {
+        "title": "CITS-to-go",
+        "icon": "fas fa-tower-broadcast",
+        "href": "https://codeberg.org/sascha8a/cits-to-go",
+        "button": { "en": "View on Codeberg", "de": "Auf Codeberg ansehen" },
+        "tech": {
+          "en": "Android app (Kotlin) · ESP32-C5",
+          "de": "Android-App (Kotlin) · ESP32-C5"
+        },
+        "date": { "en": "October 2026 – now", "de": "Oktober 2026 – heute" },
+        "summary": {
+          "en": "A portable C-ITS capture and transmit bridge: a Seeed Studio XIAO ESP32-C5 receives V2X messages from vehicles and roadside units and streams them over USB-C to an Android app, which saves them as PCAP, forwards them to MQTT in the OpenTrafficMap format and can broadcast its own CAM messages.",
+          "de": "Eine mobile C-ITS-Empfangs- und Sendebrücke: Ein Seeed Studio XIAO ESP32-C5 empfängt V2X-Nachrichten von Fahrzeugen und Straßeninfrastruktur und streamt sie per USB-C an eine Android-App, die sie als PCAP speichert, im OpenTrafficMap-Format an MQTT weiterleitet und eigene CAM-Nachrichten senden kann."
+        },
+        "bullets": [
+          {
+            "en": "Map page with a live view of received CAM and DENM messages, stations, roadside units and the own vehicle",
+            "de": "Kartenansicht mit Live-Darstellung empfangener CAM- und DENM-Nachrichten, Stationen, Roadside Units und des eigenen Fahrzeugs"
+          },
+          {
+            "en": "Decoding of CAM position, heading and speed, DENM containers and GeoNetworking headers in the Android app",
+            "de": "Dekodierung von CAM-Position, -Richtung und -Geschwindigkeit, DENM-Containern und GeoNetworking-Headern in der Android-App"
+          },
+          {
+            "en": "Selectable vehicle profiles for the CAM broadcast, including the vehicle size",
+            "de": "Wählbare Fahrzeugprofile für den CAM-Broadcast inklusive Fahrzeuggröße"
+          },
+          {
+            "en": "New app icon, a dev container for the Android app and documentation",
+            "de": "Neues App-Icon, ein Dev Container für die Android-App und Dokumentation"
+          }
+        ]
+      }
+    ]
+  },
+
+  "interests": {
+    "title": { "en": "Interests / Hobbies", "de": "Interessen / Hobbys" },
+    "items": [
+      {
+        "name": { "en": "Water skiing", "de": "Wasserski" },
+        "text": {
+          "en": "Nothing beats the rush of gliding across the water.",
+          "de": "Nichts geht über das Gefühl, übers Wasser zu gleiten."
+        },
+        "icon": "fas fa-water"
+      },
+      {
+        "name": { "en": "Motorcycles", "de": "Motorräder" },
+        "text": {
+          "en": "Exploring the world on two wheels is my passion.",
+          "de": "Die Welt auf zwei Rädern zu erkunden, ist meine Leidenschaft."
+        },
+        "image": "img/portfolio-2.webp"
+      },
+      {
+        "name": { "en": "Piano", "de": "Klavier" },
+        "text": {
+          "en": "Playing the piano can be very relaxing and inspiring.",
+          "de": "Klavierspielen kann sehr entspannend und inspirierend sein."
+        },
+        "image": "img/portfolio-3.webp"
+      },
+      {
+        "name": { "en": "Programming", "de": "Programmieren" },
+        "text": {
+          "en": "Building my own tools and side projects in all kinds of languages, just for fun.",
+          "de": "Eigene Tools und Projekte in den unterschiedlichsten Sprachen – einfach aus Spaß."
+        },
+        "icon": "fas fa-code"
+      },
+      {
+        "name": { "en": "OpenTrafficMap", "de": "OpenTrafficMap" },
+        "text": {
+          "en": "Tracking down new C-ITS stations and hosting two of my own nodes.",
+          "de": "Neue C-ITS-Stationen aufspüren und zwei eigene Nodes hosten."
+        },
+        "icon": "fas fa-map-location-dot",
+        "href": "https://opentrafficmap.org"
+      }
+    ]
+  },
+
+  "certifications": {
+    "title": { "en": "Certifications", "de": "Zertifizierungen" },
+    "items": [
+      {
+        "text": { "en": "Certified Engineer (Ing.)", "de": "Zertifizierter Ingenieur (Ing.)" },
+        "link": {
+          "href": "https://www.wko.at/site/ingenieurzertifizierung/Startseite.html",
+          "label": { "en": "Engineer Certifications WKO", "de": "Ingenieurzertifizierung WKO" }
+        }
+      },
+      {
+        "text": {
+          "en": "Xurrent Automation Rules Certification",
+          "de": "Xurrent Automation Rules – Zertifizierung"
+        },
+        "link": {
+          "href": "download/Certificate%20Xurrent%20Automation%20Rules%20(for%20Absorb).pdf",
+          "label": { "en": "View certificate", "de": "Zertifikat ansehen" }
+        }
+      },
+      {
+        "text": {
+          "en": "Xurrent Administrator Level 2-A Certification",
+          "de": "Xurrent Administrator Level 2-A – Zertifizierung"
+        },
+        "link": {
+          "href": "download/Certificate%20Xurrent%20Administrator%20Level%202-A.pdf",
+          "label": { "en": "View certificate", "de": "Zertifikat ansehen" }
+        }
+      },
+      {
+        "text": {
+          "en": "IPMA Level D (certified Junior Project Manager)",
+          "de": "IPMA Level D (zertifizierter Junior-Projektmanager)"
+        }
+      },
+      {
+        "text": { "en": "Communication and Team Building", "de": "Kommunikation und Teambuilding" }
+      },
+      {
+        "text": {
+          "en": "Oracle (Database Design, Database Programming with SQL, Database Programming with PL/SQL)",
+          "de": "Oracle (Database Design, Database Programming with SQL, Database Programming with PL/SQL)"
+        }
+      },
+      {
+        "text": {
+          "en": "Python (Programming for Everybody, Data Structures, Using Databases with Python, Using Python to Access Web Data)",
+          "de": "Python (Programming for Everybody, Data Structures, Using Databases with Python, Using Python to Access Web Data)"
+        }
+      },
+      {
+        "text": {
+          "en": "Cisco Introduction to Cybersecurity",
+          "de": "Cisco Introduction to Cybersecurity"
+        }
+      },
+      {
+        "text": {
+          "en": "Certificate of Attendance: General English Course",
+          "de": "Teilnahmebestätigung: Allgemeiner Englischkurs"
+        }
+      },
+      { "text": { "en": "Italian A1", "de": "Italienisch A1" } }
+    ]
+  },
+
+  "documents": {
+    "title": { "en": "Documents", "de": "Dokumente" },
+    "onRequest": {
+      "text": {
+        "en": "Employer references, my bachelor's diploma and the engineer certificate are available on request.",
+        "de": "Dienst- und Praktikumszeugnisse, die Bachelor-Urkunde und das Ingenieurzertifikat erhalten Sie auf Anfrage."
+      },
+      "link": { "en": "Get in touch", "de": "Kontakt aufnehmen" }
+    },
+    "items": [
+      {
+        "href": {
+          "en": "download/CV_Fabian_Steiner.pdf",
+          "de": "download/Lebenslauf_Fabian_Steiner.pdf"
+        },
+        "label": { "en": "Curriculum vitae (PDF, up to date)", "de": "Lebenslauf (PDF, aktuell)" }
+      },
+      {
+        "href": "download/Certificate%20Xurrent%20Automation%20Rules%20(for%20Absorb).pdf",
+        "label": {
+          "en": "Xurrent Automation Rules Certificate",
+          "de": "Xurrent Automation Rules – Zertifikat"
+        }
+      },
+      {
+        "href": "download/Certificate%20Xurrent%20Administrator%20Level%202-A.pdf",
+        "label": {
+          "en": "Xurrent Administrator Level 2-A Certificate",
+          "de": "Xurrent Administrator Level 2-A – Zertifikat"
+        }
+      }
+    ]
+  },
+
+  "contact": {
+    "title": { "en": "Let's Work Together", "de": "Lassen Sie uns zusammenarbeiten" },
+    "lead": {
+      "en": "Have a process worth automating, or a project in mind? I'm available for freelance automation work — remote or on-site in and around Vienna. Drop me a line or grab a slot in my calendar.",
+      "de": "Sie haben einen Prozess, der sich zu automatisieren lohnt, oder ein Projekt im Kopf? Ich bin für freiberufliche Automatisierungsprojekte verfügbar – remote oder vor Ort in und um Wien. Schreiben Sie mir oder buchen Sie direkt einen Termin in meinem Kalender."
+    },
+    "actions": [
+      {
+        "type": "primary",
+        "icon": "fas fa-paper-plane",
+        "href": "mailto:{{EMAIL_TECHWORK}}?subject=Project%20inquiry",
+        "label": { "en": "Email me", "de": "Schreiben Sie mir" },
+        "external": false
+      },
+      {
+        "type": "outline",
+        "icon": "far fa-calendar-check",
+        "href": "{{BOOKING_URL}}",
+        "label": { "en": "Book a meeting (techwork)", "de": "Termin buchen (techwork)" },
+        "external": true
+      },
+      {
+        "type": "outline",
+        "icon": "fas fa-address-card",
+        "href": "/fabian-steiner.vcf",
+        "label": { "en": "Save contact (vCard)", "de": "Kontakt speichern (vCard)" },
+        "download": true
+      }
+    ],
+    "channels": [
+      {
+        "icon": "fas fa-envelope",
+        "label": { "en": "Email (direct)", "de": "E-Mail (direkt)" },
+        "value": "{{EMAIL_DIRECT}}",
+        "href": "mailto:{{EMAIL_DIRECT}}",
+        "external": false
+      },
+      {
+        "icon": "fas fa-envelope",
+        "label": { "en": "Email (via techwork)", "de": "E-Mail (über techwork)" },
+        "value": "{{EMAIL_TECHWORK}}",
+        "href": "mailto:{{EMAIL_TECHWORK}}",
+        "external": false
+      },
+      {
+        "icon": "fab fa-linkedin",
+        "label": "LinkedIn",
+        "value": { "en": "Connect on LinkedIn", "de": "Auf LinkedIn vernetzen" },
+        "href": "https://www.linkedin.com/in/fabian-steiner-574111318/",
+        "external": true
+      },
+      {
+        "icon": "fab fa-xing",
+        "label": "Xing",
+        "value": { "en": "View my Xing profile", "de": "Xing-Profil ansehen" },
+        "href": "https://www.xing.com/profile/Fabian_SteinerBSc/cv",
+        "external": true
+      },
+      {
+        "icon": "fab fa-github",
+        "label": "GitHub",
+        "value": "@fasteiner",
+        "href": "https://github.com/fasteiner",
+        "external": true
+      },
+      {
+        "icon": "fab fa-git-alt",
+        "label": "Codeberg",
+        "value": "@fasteiner",
+        "href": "https://codeberg.org/fasteiner",
+        "external": true
+      },
+      {
+        "icon": "fas fa-location-dot",
+        "label": { "en": "Based in", "de": "Standort" },
+        "value": {
+          "en": "Vienna, Austria · remote & on-site",
+          "de": "Wien, Österreich · remote & vor Ort"
+        }
+      }
+    ]
+  },
+
+  "imprint": {
+    "title": { "en": "Imprint", "de": "Impressum" },
+    "responsible": {
+      "en": "Media owner and responsible for content",
+      "de": "Medieninhaber und für den Inhalt verantwortlich"
+    },
+    "name": "Ing. Fabian Franz Steiner BSc.",
+    "address": {
+      "en": "Wurmbstraße 44/8, 1120 Vienna, Austria",
+      "de": "Wurmbstraße 44/8, 1120 Wien, Österreich"
+    },
+    "rows": [
+      {
+        "label": { "en": "Phone", "de": "Telefon" },
+        "value": "{{PHONE}}",
+        "href": "tel:+4368110892683"
+      },
+      {
+        "label": { "en": "Email", "de": "E-Mail" },
+        "value": "{{EMAIL_DIRECT}}",
+        "href": "mailto:{{EMAIL_DIRECT}}"
+      },
+      {
+        "label": { "en": "Business purpose", "de": "Unternehmensgegenstand" },
+        "value": {
+          "en": "IT services and automation consulting",
+          "de": "IT-Dienstleistungen und Automatisierungsberatung"
+        }
+      },
+      {
+        "label": { "en": "Trade", "de": "Gewerbe" },
+        "value": {
+          "en": "Services in automatic data processing and information technology (free trade / freies Gewerbe)",
+          "de": "Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik (freies Gewerbe)"
+        }
+      },
+      { "label": { "en": "GISA number", "de": "GISA-Zahl" }, "value": "38963322" },
+      { "label": { "en": "VAT ID", "de": "UID-Nummer" }, "value": "ATU82731037" },
+      {
+        "value": {
+          "en": "Member of the Austrian Economic Chamber Vienna, UBIT division",
+          "de": "Mitglied der Wirtschaftskammer Wien, Fachgruppe UBIT (Unternehmensberatung, Buchhaltung und Informationstechnologie)"
+        }
+      },
+      {
+        "label": { "en": "Professional title", "de": "Berufsbezeichnung" },
+        "value": {
+          "en": "Ingenieur (Ing.) – awarded in Austria",
+          "de": "Ingenieur (Ing.) – verliehen in Österreich"
+        }
+      },
+      {
+        "label": { "en": "Trade authority", "de": "Gewerbebehörde" },
+        "value": {
+          "en": "Magistrate of the City of Vienna, Municipal District Office for the 12th District (Magistratisches Bezirksamt für den 12. Bezirk)",
+          "de": "Magistrat der Stadt Wien, Magistratisches Bezirksamt für den 12. Bezirk"
+        }
+      },
+      {
+        "label": { "en": "Applicable regulation", "de": "Anwendbare Rechtsvorschriften" },
+        "value": {
+          "en": "Austrian Trade Act (Gewerbeordnung, GewO)",
+          "de": "Gewerbeordnung (GewO)"
+        },
+        "link": {
+          "prefix": { "en": "available at", "de": "abrufbar unter" },
+          "label": "www.ris.bka.gv.at",
+          "href": "https://www.ris.bka.gv.at"
+        }
+      }
+    ]
+  },
+
+  "privacy": {
+    "title": { "en": "Privacy Policy", "de": "Datenschutzerklärung" },
+    "intro": {
+      "en": "This privacy policy explains how personal data is processed when you visit this website. I process as little data as possible and use no analytics or tracking services.",
+      "de": "Diese Datenschutzerklärung informiert Sie über die Verarbeitung personenbezogener Daten beim Besuch dieser Website. Ich verarbeite so wenige Daten wie möglich und setze keine Analyse- oder Tracking-Dienste ein."
+    },
+    "updated": {
+      "en": "Last updated: October 2026",
+      "de": "Stand: Oktober 2026"
+    },
+    "sections": [
+      {
+        "heading": { "en": "Controller", "de": "Verantwortlicher" },
+        "body": [
+          {
+            "en": "The controller responsible for data processing on this website is:",
+            "de": "Verantwortlich für die Datenverarbeitung auf dieser Website ist:"
+          },
+          {
+            "en": "Ing. Fabian Franz Steiner BSc., Wurmbstraße 44/8, 1120 Vienna, Austria. Email: {{EMAIL_DIRECT}}",
+            "de": "Ing. Fabian Franz Steiner BSc., Wurmbstraße 44/8, 1120 Wien, Österreich. E-Mail: {{EMAIL_DIRECT}}"
+          }
+        ]
+      },
+      {
+        "heading": { "en": "Hosting and delivery", "de": "Bereitstellung und Hosting" },
+        "body": [
+          {
+            "en": "This website is a static site provided through GitHub Pages (GitHub, Inc., USA) and delivered via the Cloudflare content delivery network (Cloudflare, Inc., USA). Both providers are certified under the EU-US Data Privacy Framework and act as processors on my behalf.",
+            "de": "Diese Website ist eine statische Seite, die über GitHub Pages (GitHub, Inc., USA) bereitgestellt und über das Content Delivery Network von Cloudflare (Cloudflare, Inc., USA) ausgeliefert wird. Beide Anbieter sind unter dem EU-US Data Privacy Framework zertifiziert und für mich als Auftragsverarbeiter tätig."
+          },
+          {
+            "en": "When the site is requested, these services process technically necessary access data such as your IP address, date and time, the requested resource and information about your browser and operating system. This is required to deliver the site securely and reliably. The legal basis is my legitimate interest in secure and performant delivery (Art. 6(1)(f) GDPR).",
+            "de": "Beim Abruf der Seite verarbeiten diese Dienste technisch notwendige Zugriffsdaten wie Ihre IP-Adresse, Datum und Uhrzeit, die angeforderte Ressource sowie Angaben zu Browser und Betriebssystem. Das ist erforderlich, um die Seite sicher und zuverlässig auszuliefern. Rechtsgrundlage ist mein berechtigtes Interesse an einer sicheren und performanten Bereitstellung (Art. 6 Abs. 1 lit. f DSGVO)."
+          },
+          {
+            "en": "In doing so, Cloudflare may set a technically necessary cookie (__cf_bm) to protect against automated abuse.",
+            "de": "Cloudflare kann dabei ein technisch notwendiges Cookie (__cf_bm) zur Abwehr von automatisiertem Missbrauch setzen."
+          }
+        ]
+      },
+      {
+        "heading": { "en": "Fonts, icons and images", "de": "Schriftarten, Symbole und Bilder" },
+        "body": [
+          {
+            "en": "All fonts (Mulish, Saira Extra Condensed), icons (Font Awesome) and images, including the status badges in the projects area, are served from this website's own server. They are not loaded from third-party services, so no data about you is transmitted to any third party when the page is displayed.",
+            "de": "Alle Schriftarten (Mulish, Saira Extra Condensed), Symbole (Font Awesome) und Bilder – einschließlich der Status-Badges im Projektbereich – werden vom eigenen Server dieser Website ausgeliefert. Sie werden nicht von Drittdiensten nachgeladen, sodass beim Anzeigen der Seite keine Daten über Sie an Dritte übertragen werden."
+          }
+        ]
+      },
+      {
+        "heading": { "en": "Local storage and cookies", "de": "Lokale Speicherung und Cookies" },
+        "body": [
+          {
+            "en": "Your language and theme (light/dark) preference is stored exclusively locally in your browser (localStorage). This information is not transmitted to me or to third parties and serves only to retain your choice on your next visit.",
+            "de": "Ihre Sprach- und Designeinstellung (hell/dunkel) speichere ich ausschließlich lokal in Ihrem Browser (localStorage). Diese Angaben werden nicht an mich oder Dritte übertragen und dienen nur dazu, Ihre Auswahl beim nächsten Besuch beizubehalten."
+          },
+          {
+            "en": "No cookies are set for analytics or advertising purposes. As only technically necessary storage is used, no consent (and no cookie banner) is required under Section 165(3) of the Austrian Telecommunications Act (TKG 2021).",
+            "de": "Es werden keine Cookies zu Analyse- oder Werbezwecken gesetzt. Da ausschließlich technisch notwendige Speicherung zum Einsatz kommt, ist nach § 165 Abs. 3 TKG 2021 keine Einwilligung (und kein Cookie-Banner) erforderlich."
+          }
+        ]
+      },
+      {
+        "heading": { "en": "Contacting me", "de": "Kontaktaufnahme" },
+        "body": [
+          {
+            "en": "If you contact me by email ({{EMAIL_DIRECT}}), I process the data you provide solely to handle your request. The legal basis is the initiation or performance of a contract and my legitimate interest in responding to your enquiry (Art. 6(1)(b) and (f) GDPR).",
+            "de": "Wenn Sie mich per E-Mail ({{EMAIL_DIRECT}}) kontaktieren, verarbeite ich die von Ihnen übermittelten Daten ausschließlich zur Bearbeitung Ihrer Anfrage. Rechtsgrundlage ist die Anbahnung oder Erfüllung eines Vertrags sowie mein berechtigtes Interesse an der Beantwortung Ihrer Anfrage (Art. 6 Abs. 1 lit. b und f DSGVO)."
+          },
+          {
+            "en": "The appointment-booking button leads to a Microsoft service (Outlook/Bookings) and is only called when you click it; Microsoft's privacy terms then apply.",
+            "de": "Der Button zur Terminbuchung führt zu einem Dienst von Microsoft (Outlook/Bookings) und wird erst beim Anklicken aufgerufen; es gelten dann die Datenschutzbestimmungen von Microsoft."
+          }
+        ]
+      },
+      {
+        "heading": { "en": "Retention and your rights", "de": "Speicherdauer und Ihre Rechte" },
+        "body": [
+          {
+            "en": "Access data in server logs is retained by the hosting providers only as long as necessary for operation and security. I keep email enquiries for as long as needed to handle them and to meet legal obligations.",
+            "de": "Zugriffsdaten in Server-Logs werden von den Hosting-Anbietern nur so lange gespeichert, wie es für Betrieb und Sicherheit erforderlich ist. E-Mail-Anfragen bewahre ich so lange auf, wie es zur Bearbeitung und aufgrund gesetzlicher Pflichten nötig ist."
+          },
+          {
+            "en": "You have the right to access, rectification, erasure, restriction of processing, data portability and the right to object. To exercise these rights, please use the email address stated above.",
+            "de": "Ihnen stehen das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie ein Widerspruchsrecht zu. Wenden Sie sich dazu bitte an die oben genannte E-Mail-Adresse."
+          },
+          {
+            "en": "You also have the right to lodge a complaint with the Austrian Data Protection Authority (Österreichische Datenschutzbehörde, Barichgasse 40-42, 1030 Vienna, dsb.gv.at).",
+            "de": "Außerdem haben Sie das Recht auf Beschwerde bei der österreichischen Datenschutzbehörde (Österreichische Datenschutzbehörde, Barichgasse 40-42, 1030 Wien, dsb.gv.at)."
+          }
+        ]
+      }
+    ]
+  }
+}

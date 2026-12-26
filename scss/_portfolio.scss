@@ -1,0 +1,114 @@
+// Interests / hobbies hover-caption tiles (Start Bootstrap "stylish-portfolio").
+
+.portfolio-item {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  max-width: 530px;
+  margin: 0 auto 1rem;
+
+  // Uniform tiles: every interest image fills the same-shaped box (cropped to
+  // cover) so the grid stays even regardless of the source image's dimensions.
+  aspect-ratio: 3 / 2;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  // The tiles are links; keep the underline off the icon and caption.
+  text-decoration: none;
+
+  // Icon tile for hobbies without a photo — same box, branded gradient. The
+  // icon is a large, faint watermark on the right, so the caption (with its
+  // own backdrop) can overlap it at any text length without hurting legibility.
+  .portfolio-icon {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+    height: 100%;
+    padding-right: 8%;
+    font-size: 6rem;
+    color: rgba(#fff, 0.22);
+    background: linear-gradient(135deg, $primary, shade-color($primary, 55%));
+  }
+
+  .caption {
+    display: flex;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    .caption-content {
+      position: relative;
+      z-index: 1;
+      color: #fff;
+      margin: auto 2rem 2rem;
+
+      // Subtle backdrop so the caption stays readable over any image.
+      &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.3);
+        border-radius: 10px;
+        z-index: -1;
+      }
+
+      p {
+        font-weight: 300;
+        font-size: 1.2rem;
+      }
+    }
+  }
+
+  h3 {
+    color: #fff;
+    font-size: 2rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .portfolio-item {
+    // Cap each tile and centre it in its column (the row uses no gutters).
+    max-width: 500px;
+    margin: 0 auto 1.5rem;
+
+    .portfolio-icon {
+      font-size: 9rem;
+    }
+
+    .caption {
+      transition:
+        clip-path 0.25s ease-out,
+        background-color 0.7s;
+      clip-path: inset(0);
+
+      .caption-content {
+        transition: opacity 0.25s;
+        margin: auto 2.5rem 2.5rem;
+      }
+    }
+
+    img,
+    .portfolio-icon {
+      transition: clip-path 0.25s ease-out;
+      clip-path: inset(-1px);
+    }
+
+    &:hover img,
+    &:hover .portfolio-icon {
+      clip-path: inset(2rem);
+    }
+
+    &:hover .caption {
+      background-color: rgba($primary, 0.9);
+      clip-path: inset(2rem);
+    }
+  }
+}
