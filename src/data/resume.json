@@ -252,13 +252,17 @@
         "delivery": "techwork",
         "title": { "en": "API & Integration Engineering", "de": "API- & Integrations-Engineering" },
         "desc": {
-          "en": "Make your tools talk to each other. REST and GraphQL integrations across the platforms your business already runs on.",
-          "de": "Bringen Sie Ihre Tools zum Sprechen. REST- und GraphQL-Integrationen über die Plattformen, die Sie bereits nutzen."
+          "en": "Make your tools talk to each other. REST and GraphQL integrations across the platforms your business already runs on — now also with custom web apps as a dedicated user interface for whichever systems you connect.",
+          "de": "Bringen Sie Ihre Tools zum Sprechen. REST- und GraphQL-Integrationen über die Plattformen, die Sie bereits nutzen – jetzt auch mit Custom Web Apps als eigener Benutzeroberfläche, angebunden an die Systeme Ihrer Wahl."
         },
         "points": [
           { "en": "REST & GraphQL API scripting", "de": "REST- & GraphQL-API-Scripting" },
           { "en": "Jira & Azure DevOps integrations", "de": "Jira- & Azure-DevOps-Integrationen" },
-          { "en": "Big Data / ETL integrations", "de": "Big-Data- / ETL-Integrationen" }
+          { "en": "Big Data / ETL integrations", "de": "Big-Data- / ETL-Integrationen" },
+          {
+            "en": "Custom web apps as a UI for your systems",
+            "de": "Custom Web Apps als Oberfläche für Ihre Systeme"
+          }
         ]
       },
       {
